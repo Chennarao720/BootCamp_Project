@@ -1,0 +1,42 @@
+[
+    {
+      "id":1,
+      "img":"/images/java.png",
+      "Course":"Java Full Stack",
+      "duration":"3-monts",
+      "fee":"40,000"
+
+    },
+     {
+      "id":1,
+      "img":"/images/java.png",
+      "Course":"Java Full Stack",
+      "duration":"3-monts",
+      "fee":"40,000"
+
+    },
+     {
+      "id":1,
+      "img":"/images/java.png",
+      "Course":"Java Full Stack",
+      "duration":"3-monts",
+      "fee":"40,000"
+
+    },
+     {
+      "id":1,
+      "img":"/images/java.png",
+      "Course":"Java Full Stack",
+      "duration":"3-monts",
+      "fee":"40,000"
+
+    },
+     {
+      "id":1,
+      "img":"/images/java.png",
+      "Course":"Java Full Stack",
+      "duration":"3-monts",
+      "fee":"40,000"
+
+    }
+]
